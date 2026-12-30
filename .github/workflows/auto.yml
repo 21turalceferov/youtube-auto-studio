@@ -11,5 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Run Python
+      - name: Select topic
         run: python3 main.py
+
+      - name: Create script
+        run: python3 video.py
